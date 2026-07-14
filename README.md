@@ -1,34 +1,35 @@
 # Employee Payroll Service
 
-## Project Overview
+## Project Description
 
-Employee Payroll Service is a Java-based application developed to understand **Java IO**, **Java NIO**, **File Handling**, **Watch Service**, and **JUnit Testing**. The project demonstrates how employee payroll data can be read from the console, stored in files, retrieved for analysis, and monitored using Java's File APIs.
+Employee Payroll Service is a Core Java application developed to understand Java IO concepts such as console input/output, file handling, Java NIO APIs, Watch Service, and JUnit testing.
 
-The application is implemented incrementally using different use cases, each introducing a new Java IO concept.
+In **UC1**, the application reads employee payroll details from the console and displays them back to the user.
 
 ---
 
-## Objectives
+## UC1 – Read and Write Employee Payroll to Console
 
-* Read and write employee payroll details using the console.
-* Perform various file operations using Java File API.
-* Monitor directories using Java NIO Watch Service.
-* Store employee payroll information in files.
-* Read payroll information from files.
-* Perform basic analysis on employee payroll data.
-* Validate file operations using JUnit test cases.
+### Objective
+
+Create an Employee Payroll application that:
+
+* Creates an `EmployeePayrollData` class with:
+
+  * Employee ID
+  * Employee Name
+  * Employee Salary
+* Reads employee details from the console.
+* Displays the entered employee details on the console.
 
 ---
 
 ## Technologies Used
 
 * Java
-* Java IO (`java.io`)
-* Java NIO (`java.nio.file`)
-* Java Collections
-* Java Streams
-* JUnit 5
 * Eclipse IDE
+* Java Scanner
+* Object-Oriented Programming (OOP)
 * Git & GitHub
 
 ---
@@ -39,177 +40,66 @@ The application is implemented incrementally using different use cases, each int
 EmployeePayrollService
 │
 ├── src
-│   ├── com.employeepayroll.model
-│   │      EmployeePayrollData.java
-│   │
-│   ├── com.employeepayroll.service
-│   │      EmployeePayrollService.java
-│   │      EmployeePayrollFileIOService.java
-│   │      WatchServiceExample.java
-│   │
-│   ├── com.employeepayroll.util
-│   │      FileUtils.java
-│   │
-│   └── com.employeepayroll
-│          EmployeePayrollMain.java
+│   └── com
+│       └── employeepayroll
+│           ├── model
+│           │     EmployeePayrollData.java
+│           ├── service
+│           │     EmployeePayrollService.java
+│           └── EmployeePayrollMain.java
 │
-├── test
-│      EmployeePayrollServiceTest.java
-│      FileOperationTest.java
-│
-├── payroll-file.txt
 ├── README.md
 └── .gitignore
 ```
 
 ---
 
-# Use Cases
+## Features
 
-## UC1 – Read and Write Employee Payroll to Console
-
-* Create an Employee Payroll class containing employee ID, name, and salary.
 * Read employee details from the console.
-* Display employee details on the console.
+* Store employee information in an object.
+* Display employee payroll details.
+* Uses separate model and service classes following OOP principles.
 
 ---
 
-## UC2 – File Operations
+## Sample Output
 
-Implement Java File API operations such as:
+```text
+Enter Employee ID: 101
+Enter Employee Name: Raju
+Enter Employee Salary: 50000
 
-* Check whether a file exists.
-* Delete a file.
-* Verify file deletion.
-* Create a directory.
-* Create an empty file.
-* List files and directories.
-* List files based on extension.
-
-JUnit test cases are written to validate file operations.
-
----
-
-## UC3 – Watch Service
-
-Create a Watch Service to monitor a directory and its files.
-
-The application detects:
-
-* File creation
-* File modification
-* File deletion
-
-Also counts the total number of entries inside the monitored directory.
-
----
-
-## UC4 – Store Employee Payroll in a File
-
-* Create employee payroll objects.
-* Write employee details to a payroll file using Java IO.
-* Count the number of records to verify successful write operations.
-
----
-
-## UC5 – Print Employee Payroll
-
-* Read employee payroll data from the payroll file.
-* Print all employee records.
-* Verify the number of entries stored in the file.
-
----
-
-## UC5 – Count Number of Entries
-
-Provide functionality to count the total number of employee records present in the payroll file using Java NIO.
-
----
-
-## UC6 – Read Payroll File for Analysis
-
-Read employee payroll records from the file and perform operations such as:
-
-* Count employees
-* Total salary
-* Average salary
-* Maximum salary
-* Minimum salary
-
----
-
-## JUnit Test Cases
-
-JUnit 5 is used to validate:
-
-* File creation
-* File deletion
-* Directory creation
-* File existence
-* Employee payroll write operation
-* Employee payroll read operation
-* Entry count verification
-* File analysis operations
+Employee Payroll Details
+-------------------------
+Employee ID : 101
+Employee Name : Raju
+Employee Salary : 50000.0
+```
 
 ---
 
 ## Concepts Covered
 
-* Object-Oriented Programming
 * Classes and Objects
-* Encapsulation
 * Constructors
+* Encapsulation
 * Scanner Class
-* Java IO
-* Java NIO
-* File Handling
-* BufferedReader
-* BufferedWriter
-* PrintWriter
-* File API
-* Files API
-* Path API
-* WatchService API
-* Streams API
-* Java Collections
-* Exception Handling
-* JUnit 5 Testing
-* Assertions
-
----
-
-## Sample Employee Record
-
-```text
-Employee ID : 101
-Employee Name : Ram Raj
-Employee Salary : 50000
-```
-
----
-
-## Learning Outcomes
-
-After completing this project, you will be able to:
-
-* Build Java console applications.
-* Work with files and directories using Java IO and NIO.
-* Monitor file system events using Watch Service.
-* Store and retrieve structured data from files.
-* Perform file-based data analysis using Java Streams.
-* Write JUnit test cases for file handling applications.
-* Organize Java projects using packages and object-oriented design principles.
+* Console Input and Output
+* Method Creation
+* Object Creation
+* `toString()` Method
+* Package Organization
 
 ---
 
 ## Future Enhancements
 
-* CSV file support
-* JSON serialization using Jackson or Gson
-* Database integration using JDBC
-* Logging using Log4j or SLF4J
-* Employee search and update functionality
-* Spring Boot REST API integration
+* **UC2:** Perform File Operations (Create, Delete, Check Existence, List Files)
+* **UC3:** Monitor Directories using Java NIO Watch Service
+* **UC4:** Store Employee Payroll in a File
+* **UC5:** Print Employee Payroll from a File and Count Entries
+* **UC6:** Read Payroll File and Perform Employee Data Analysis
 
 ---
 
@@ -218,22 +108,3 @@ After completing this project, you will be able to:
 **Ram Raj**
 
 Java Full Stack Developer
-
----
-
-## Repository Workflow
-
-```text
-main
-│
-└── dev
-     ├── uc1-read-write-console
-     ├── uc2-file-operations
-     ├── uc3-watch-service
-     ├── uc4-write-payroll-file
-     ├── uc5-print-payroll-file
-     ├── uc5-count-entries
-     └── uc6-read-analysis
-```
-
-Each use case is implemented in a separate feature branch. After testing, the feature branch is merged into the `dev` branch. Once all use cases are completed and verified, the `dev` branch is merged into the `main` branch.
