@@ -1,43 +1,46 @@
-# UC4 – Store Employee Payroll into a File
+# UC5 – Print Employee Payroll from File
 
 ## Objective
 
-Implement the Employee Payroll Service to store employee payroll details in a file using Java IO.
+Implement the Employee Payroll Service to read employee payroll records from a file and display them on the console.
 
 ## Features
 
-* Create employee payroll objects.
-* Write employee details to a payroll file.
-* Store one employee record per line.
-* Count the number of records written to verify the operation.
-* Validate the functionality using JUnit test cases.
+* Read employee payroll records from a text file.
+* Display each employee record line by line.
+* Count the number of records stored in the payroll file.
+* Verify the operation using JUnit test cases.
 
 ## Technologies Used
 
 * Java
-* Java IO (`FileWriter`, `BufferedWriter`)
-* Java Collections (`List`, `ArrayList`)
+* Java IO (`FileReader`, `BufferedReader`)
 * Java NIO (`Files.lines()`)
 * JUnit 5
 
 ## Concepts Covered
 
-* File Writing
-* BufferedWriter
-* FileWriter
+* File Reading
+* BufferedReader
+* FileReader
+* While Loop
+* `readLine()`
 * Try-with-Resources
-* Collections
-* Object-Oriented Programming
 * Stream API (`Files.lines()`)
-* JUnit Assertions
+* Exception Handling
 
 ## Sample Output
 
 ```text
-Employee Payroll written successfully.
+Employee Payroll Details
+
+101,Ram,50000.0
+102,Raju,60000.0
+103,Kiran,70000.0
+
 Number of Entries : 3
 ```
 
 ## Learning Outcome
 
-This use case demonstrates how to write multiple employee payroll records to a text file using Java IO and verify the write operation by counting the number of records stored in the file.
+This use case demonstrates how to read text files using `BufferedReader`, display employee payroll records, and verify the number of stored records using Java NIO.

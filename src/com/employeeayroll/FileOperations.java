@@ -9,8 +9,11 @@ public class FileOperations {
     public long countEntries(String filePath) {
 
         try {
+
             return Files.lines(Paths.get(filePath)).count();
+
         } catch (IOException e) {
+
             System.out.println(e.getMessage());
         }
 

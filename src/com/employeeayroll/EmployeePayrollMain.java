@@ -1,25 +1,19 @@
 package com.employeeayroll;
 
-import java.util.ArrayList;
-import java.util.List;
-
 public class EmployeePayrollMain {
 
     public static void main(String[] args) {
 
-        List<EmployeePayrollData> employeeList = new ArrayList<>();
+        EmployeePayrollFileService service =
+                new EmployeePayrollFileService();
 
-        employeeList.add(new EmployeePayrollData(101, "Ram", 50000));
-        employeeList.add(new EmployeePayrollData(102, "Raju", 60000));
-        employeeList.add(new EmployeePayrollData(103, "Kiran", 70000));
+        service.printEmployeePayroll();
 
-        EmployeePayrollFileService service = new EmployeePayrollFileService();
+        FileOperations operation =
+                new FileOperations();
 
-        service.writeEmployeePayroll(employeeList);
-
-        FileOperations operation = new FileOperations();
-
-        System.out.println("Number of Entries : "
-                + operation.countEntries(EmployeePayrollFileService.PAYROLL_FILE));
+        System.out.println("\nNumber of Entries : "
+                + operation.countEntries(
+                EmployeePayrollFileService.PAYROLL_FILE));
     }
 }
