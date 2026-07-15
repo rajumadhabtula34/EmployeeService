@@ -1,46 +1,52 @@
-# UC5 – Print Employee Payroll from File
+# UC6 – Read Employee Payroll File for Analysis
 
 ## Objective
 
-Implement the Employee Payroll Service to read employee payroll records from a file and display them on the console.
+Implement the Employee Payroll Service to read employee payroll records from a file and perform basic analysis using Java Streams.
 
 ## Features
 
 * Read employee payroll records from a text file.
-* Display each employee record line by line.
-* Count the number of records stored in the payroll file.
-* Verify the operation using JUnit test cases.
+* Convert each record into an `EmployeePayrollData` object.
+* Calculate:
+
+  * Number of Employees
+  * Total Salary
+  * Average Salary
+  * Maximum Salary
+  * Minimum Salary
+* Validate the read operation using JUnit test cases.
 
 ## Technologies Used
 
 * Java
 * Java IO (`FileReader`, `BufferedReader`)
-* Java NIO (`Files.lines()`)
+* Java Collections (`ArrayList`)
+* Java Streams
 * JUnit 5
 
 ## Concepts Covered
 
 * File Reading
 * BufferedReader
-* FileReader
-* While Loop
-* `readLine()`
-* Try-with-Resources
-* Stream API (`Files.lines()`)
+* String Splitting (`split()`)
+* Parsing (`Integer.parseInt()`, `Double.parseDouble()`)
+* Collections
+* Stream API
+* Method References
+* Aggregate Operations (`sum`, `average`, `max`, `min`)
 * Exception Handling
 
 ## Sample Output
 
 ```text
-Employee Payroll Details
-
-101,Ram,50000.0
-102,Raju,60000.0
-103,Kiran,70000.0
-
-Number of Entries : 3
+Number of Employees : 3
+Total Salary : 180000.0
+Average Salary : 60000.0
+Maximum Salary : 70000.0
+Minimum Salary : 50000.0
 ```
 
 ## Learning Outcome
 
-This use case demonstrates how to read text files using `BufferedReader`, display employee payroll records, and verify the number of stored records using Java NIO.
+This use case demonstrates how to read structured payroll data from a file, convert it into Java objects, and perform statistical analysis using the Java Stream API.

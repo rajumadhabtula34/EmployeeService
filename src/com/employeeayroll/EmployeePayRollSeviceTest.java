@@ -2,24 +2,21 @@ package com.employeeayroll;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
+import java.util.List;
+
 import org.junit.jupiter.api.Test;
 
 public class EmployeePayRollSeviceTest {
 
     @Test
-    public void givenPayrollFile_WhenRead_ShouldReturnCorrectEntries() {
+    public void givenPayrollFile_WhenRead_ShouldReturnThreeEmployees() {
 
         EmployeePayrollFileService service =
                 new EmployeePayrollFileService();
 
-        service.printEmployeePayroll();
+        List<EmployeePayrollData> employees =
+                service.readEmployeePayroll();
 
-        FileOperations operation =
-                new FileOperations();
-
-        long count = operation.countEntries(
-                EmployeePayrollFileService.PAYROLL_FILE);
-
-        assertEquals(3, count);
+        assertEquals(3, employees.size());
     }
 }

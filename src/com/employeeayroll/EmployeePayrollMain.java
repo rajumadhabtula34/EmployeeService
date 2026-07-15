@@ -7,13 +7,6 @@ public class EmployeePayrollMain {
         EmployeePayrollFileService service =
                 new EmployeePayrollFileService();
 
-        service.printEmployeePayroll();
-
-        FileOperations operation =
-                new FileOperations();
-
-        System.out.println("\nNumber of Entries : "
-                + operation.countEntries(
-                EmployeePayrollFileService.PAYROLL_FILE));
+        service.analyseEmployeePayroll();
     }
 }
