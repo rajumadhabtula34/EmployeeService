@@ -1,110 +1,51 @@
-# Employee Payroll Service
+# UC3 – Directory Watch Service
 
-## Project Description
+## Objective
 
-Employee Payroll Service is a Core Java application developed to understand Java IO concepts such as console input/output, file handling, Java NIO APIs, Watch Service, and JUnit testing.
+Implement Java NIO Watch Service to monitor a directory for file system events.
 
-In **UC1**, the application reads employee payroll details from the console and displays them back to the user.
+## Features
 
----
-
-## UC1 – Read and Write Employee Payroll to Console
-
-### Objective
-
-Create an Employee Payroll application that:
-
-* Creates an `EmployeePayrollData` class with:
-
-  * Employee ID
-  * Employee Name
-  * Employee Salary
-* Reads employee details from the console.
-* Displays the entered employee details on the console.
-
----
+* Watch a specified directory.
+* Detect file creation events.
+* Detect file modification events.
+* Detect file deletion events.
+* Count the total number of files and directories using `Files.walk()`.
 
 ## Technologies Used
 
 * Java
-* Eclipse IDE
-* Java Scanner
-* Object-Oriented Programming (OOP)
-* Git & GitHub
+* Java NIO
+* WatchService API
+* Path API
+* Files API
+* JUnit 5
 
----
+## Concepts Covered
 
-## Project Structure
-
-```text
-EmployeePayrollService
-│
-├── src
-│   └── com
-│       └── employeepayroll
-│           ├── model
-│           │     EmployeePayrollData.java
-│           ├── service
-│           │     EmployeePayrollService.java
-│           └── EmployeePayrollMain.java
-│
-├── README.md
-└── .gitignore
-```
-
----
-
-## Features
-
-* Read employee details from the console.
-* Store employee information in an object.
-* Display employee payroll details.
-* Uses separate model and service classes following OOP principles.
-
----
+* `Path`
+* `Paths`
+* `WatchService`
+* `WatchKey`
+* `WatchEvent`
+* `StandardWatchEventKinds`
+* `Files.walk()`
+* Exception Handling
+* Infinite Loop (`while(true)`)
 
 ## Sample Output
 
 ```text
-Enter Employee ID: 101
-Enter Employee Name: Raju
-Enter Employee Salary: 50000
+Watching Directory:
+C:\EmployeePayroll\PayrollFiles
 
-Employee Payroll Details
--------------------------
-Employee ID : 101
-Employee Name : Raju
-Employee Salary : 50000.0
+ENTRY_CREATE : employee.txt
+ENTRY_MODIFY : employee.txt
+ENTRY_DELETE : employee.txt
+
+Number of Entries : 4
 ```
 
----
+## Learning Outcome
 
-## Concepts Covered
-
-* Classes and Objects
-* Constructors
-* Encapsulation
-* Scanner Class
-* Console Input and Output
-* Method Creation
-* Object Creation
-* `toString()` Method
-* Package Organization
-
----
-
-## Future Enhancements
-
-* **UC2:** Perform File Operations (Create, Delete, Check Existence, List Files)
-* **UC3:** Monitor Directories using Java NIO Watch Service
-* **UC4:** Store Employee Payroll in a File
-* **UC5:** Print Employee Payroll from a File and Count Entries
-* **UC6:** Read Payroll File and Perform Employee Data Analysis
-
----
-
-## Author
-
-**Ram Raj**
-
-Java Full Stack Developer
+This use case demonstrates how Java NIO's Watch Service can monitor a directory in real time for file creation, modification, and deletion events, while also using `Files.walk()` to count directory entries.

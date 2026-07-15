@@ -4,10 +4,16 @@ public class EmployeePayrollMain {
 
     public static void main(String[] args) {
 
-        EmployeePayrollService service = new EmployeePayrollService();
+        String directory = "PayrollFiles";
 
-        EmployeePayrollData employee = service.readEmployeePayrollData();
+        FileOperations operation = new FileOperations();
 
-        service.writeEmployeePayrollData(employee);
+        System.out.println("Number of Entries : "
+                + operation.countEntries(directory));
+
+        DirectoryWatchService watch =
+                new DirectoryWatchService();
+
+        watch.watchDirectory(directory);
     }
 }
