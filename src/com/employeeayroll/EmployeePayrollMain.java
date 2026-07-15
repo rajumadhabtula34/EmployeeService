@@ -4,10 +4,23 @@ public class EmployeePayrollMain {
 
     public static void main(String[] args) {
 
-        EmployeePayrollService service = new EmployeePayrollService();
+        FileOperations operation = new FileOperations();
 
-        EmployeePayrollData employee = service.readEmployeePayrollData();
+        String directory = "PayrollFiles";
+        String file = "PayrollFiles/employee.txt";
 
-        service.writeEmployeePayrollData(employee);
+        operation.createDirectory(directory);
+
+        operation.createEmptyFile(file);
+
+        operation.checkFileExists(file);
+
+        operation.listFilesAndDirectories(".");
+
+        operation.listFilesWithExtension(".", ".java");
+
+        operation.deleteFile(file);
+
+        operation.checkFileExists(file);
     }
 }
