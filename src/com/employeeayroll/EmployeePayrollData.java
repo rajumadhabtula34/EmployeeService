@@ -14,8 +14,6 @@ public class EmployeePayrollData {
 
     @Override
     public String toString() {
-        return "Employee ID : " + id +
-               "\nEmployee Name : " + name +
-               "\nEmployee Salary : " + salary;
+        return id + "," + name + "," + salary;
     }
 }

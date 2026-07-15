@@ -1,51 +1,43 @@
-# UC3 – Directory Watch Service
+# UC4 – Store Employee Payroll into a File
 
 ## Objective
 
-Implement Java NIO Watch Service to monitor a directory for file system events.
+Implement the Employee Payroll Service to store employee payroll details in a file using Java IO.
 
 ## Features
 
-* Watch a specified directory.
-* Detect file creation events.
-* Detect file modification events.
-* Detect file deletion events.
-* Count the total number of files and directories using `Files.walk()`.
+* Create employee payroll objects.
+* Write employee details to a payroll file.
+* Store one employee record per line.
+* Count the number of records written to verify the operation.
+* Validate the functionality using JUnit test cases.
 
 ## Technologies Used
 
 * Java
-* Java NIO
-* WatchService API
-* Path API
-* Files API
+* Java IO (`FileWriter`, `BufferedWriter`)
+* Java Collections (`List`, `ArrayList`)
+* Java NIO (`Files.lines()`)
 * JUnit 5
 
 ## Concepts Covered
 
-* `Path`
-* `Paths`
-* `WatchService`
-* `WatchKey`
-* `WatchEvent`
-* `StandardWatchEventKinds`
-* `Files.walk()`
-* Exception Handling
-* Infinite Loop (`while(true)`)
+* File Writing
+* BufferedWriter
+* FileWriter
+* Try-with-Resources
+* Collections
+* Object-Oriented Programming
+* Stream API (`Files.lines()`)
+* JUnit Assertions
 
 ## Sample Output
 
 ```text
-Watching Directory:
-C:\EmployeePayroll\PayrollFiles
-
-ENTRY_CREATE : employee.txt
-ENTRY_MODIFY : employee.txt
-ENTRY_DELETE : employee.txt
-
-Number of Entries : 4
+Employee Payroll written successfully.
+Number of Entries : 3
 ```
 
 ## Learning Outcome
 
-This use case demonstrates how Java NIO's Watch Service can monitor a directory in real time for file creation, modification, and deletion events, while also using `Files.walk()` to count directory entries.
+This use case demonstrates how to write multiple employee payroll records to a text file using Java IO and verify the write operation by counting the number of records stored in the file.
